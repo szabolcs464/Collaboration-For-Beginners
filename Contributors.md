@@ -700,3 +700,8 @@
 - Place: delhi, India
 - Bio:  Student | Beginner Open Source Contributor
 - GitHub: [sudhanshu](https://github.com/sudhanshu1239g)
+
+#### Name: [szabolcs464](https://github.com/szabolcs464)
+- Place: Haarghita, Romania
+- Bio:  Student | Beginner Website Developer
+- GitHub: [szabolcs464](https://github.com/szabolcs464)
